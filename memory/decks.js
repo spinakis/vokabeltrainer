@@ -2486,7 +2486,7 @@ window.MEMORY_DECKS = [
 "t": "Ἥρα"
 },
 "b": {
-"t": "Zepter · Diadem · Schleier"
+"t": "Pfau · Zepter · Diadem"
 }
 },
 {
@@ -2494,7 +2494,7 @@ window.MEMORY_DECKS = [
 "t": "Ποσειδῶν"
 },
 "b": {
-"t": "Dreizack · Delfin"
+"t": "Dreizack · Delfin · Pferd"
 }
 },
 {
@@ -2502,7 +2502,7 @@ window.MEMORY_DECKS = [
 "t": "Δημήτηρ"
 },
 "b": {
-"t": "Ähren · Fackel"
+"t": "Ähren · Fackel · Mohn"
 }
 },
 {
@@ -2518,7 +2518,7 @@ window.MEMORY_DECKS = [
 "t": "Ἀφροδίτη"
 },
 "b": {
-"t": "Eros · Taube · Spiegel"
+"t": "Taube · Muschel · Eros"
 }
 },
 {
@@ -2526,7 +2526,7 @@ window.MEMORY_DECKS = [
 "t": "Ἀθηνᾶ"
 },
 "b": {
-"t": "Helm · Aigis · Eule"
+"t": "Helm · Aigis · Eule · Ölbaum"
 }
 },
 {
@@ -2534,7 +2534,7 @@ window.MEMORY_DECKS = [
 "t": "Ἥφαιστος"
 },
 "b": {
-"t": "Hammer · Zange · Arbeitskittel"
+"t": "Hammer · Zange · Amboss"
 }
 },
 {
@@ -2542,7 +2542,7 @@ window.MEMORY_DECKS = [
 "t": "Ἀπόλλων"
 },
 "b": {
-"t": "Leier · Lorbeer · Bogen"
+"t": "Lorbeerkranz · Leier · Bogen"
 }
 },
 {
@@ -2566,7 +2566,7 @@ window.MEMORY_DECKS = [
 "t": "Ἑρμῆς"
 },
 "b": {
-"t": "Heroldstab · Flügelhut · Flügelschuhe"
+"t": "Heroldsstab · Flügelhut · Flügelschuhe"
 }
 }
 ]
@@ -2581,7 +2581,7 @@ window.MEMORY_DECKS = [
 "t": "Ζεύς"
 },
 "b": {
-"t": "Himmel und Wetter · Herrscher über Götter und Menschen · Recht"
+"t": "Himmel und Wetter · Herrscher über Götter und Menschen · Recht und Eid"
 }
 },
 {
@@ -2589,7 +2589,7 @@ window.MEMORY_DECKS = [
 "t": "Ἥρα"
 },
 "b": {
-"t": "Ehe · Frauen · Königin der Götter"
+"t": "Ehe und Familie · Königin der Götter"
 }
 },
 {
@@ -2613,7 +2613,7 @@ window.MEMORY_DECKS = [
 "t": "Ἄρης"
 },
 "b": {
-"t": "Krieg, der blutige, wilde Kampf"
+"t": "Krieg: der blutige, wilde Kampf"
 }
 },
 {
@@ -2629,7 +2629,7 @@ window.MEMORY_DECKS = [
 "t": "Ἀθηνᾶ"
 },
 "b": {
-"t": "Kluger Rat · Handwerk und Weben · Schutz der Stadt"
+"t": "Weisheit und kluger Rat · Handwerk und Weben · Schutz der Stadt"
 }
 },
 {
@@ -2645,7 +2645,7 @@ window.MEMORY_DECKS = [
 "t": "Ἀπόλλων"
 },
 "b": {
-"t": "Weissagung · Musik und Dichtung · Heilung"
+"t": "Weissagung (Delphi) · Musik und Dichtung · Heilung"
 }
 },
 {
@@ -2669,7 +2669,7 @@ window.MEMORY_DECKS = [
 "t": "Ἑρμῆς"
 },
 "b": {
-"t": "Götterbote · Wege und Reisende · Handel"
+"t": "Götterbote · Reisende · Handel · Geleit der Toten"
 }
 }
 ]
@@ -2692,7 +2692,7 @@ window.MEMORY_DECKS = [
 "i": "bilder/hera.jpg"
 },
 "b": {
-"t": "Zepter · Diadem · Schleier"
+"t": "Pfau · Zepter · Diadem"
 }
 },
 {
@@ -2700,7 +2700,7 @@ window.MEMORY_DECKS = [
 "i": "bilder/poseidon.jpg"
 },
 "b": {
-"t": "Dreizack · Delfin"
+"t": "Dreizack · Delfin · Pferd"
 }
 },
 {
@@ -2708,7 +2708,7 @@ window.MEMORY_DECKS = [
 "i": "bilder/demeter.jpg"
 },
 "b": {
-"t": "Ähren · Fackel"
+"t": "Ähren · Fackel · Mohn"
 }
 },
 {
@@ -2724,7 +2724,7 @@ window.MEMORY_DECKS = [
 "i": "bilder/aphrodite.jpg"
 },
 "b": {
-"t": "Eros · Taube · Spiegel"
+"t": "Taube · Muschel · Eros"
 }
 },
 {
@@ -2732,7 +2732,7 @@ window.MEMORY_DECKS = [
 "i": "bilder/athene.jpg"
 },
 "b": {
-"t": "Helm · Aigis · Eule"
+"t": "Helm · Aigis · Eule · Ölbaum"
 }
 },
 {
@@ -2740,7 +2740,7 @@ window.MEMORY_DECKS = [
 "i": "bilder/hephaistos.jpg"
 },
 "b": {
-"t": "Hammer · Zange · Arbeitskittel"
+"t": "Hammer · Zange · Amboss"
 }
 },
 {
@@ -2748,7 +2748,7 @@ window.MEMORY_DECKS = [
 "i": "bilder/apollon.jpg"
 },
 "b": {
-"t": "Leier · Lorbeer · Bogen"
+"t": "Lorbeerkranz · Leier · Bogen"
 }
 },
 {
@@ -2772,7 +2772,7 @@ window.MEMORY_DECKS = [
 "i": "bilder/hermes.jpg"
 },
 "b": {
-"t": "Heroldstab · Flügelhut · Flügelschuhe"
+"t": "Heroldsstab · Flügelhut · Flügelschuhe"
 }
 }
 ]
@@ -4551,8 +4551,8 @@ window.MEMORY_DECKS = [
 },
 {
 "id": "mythologia",
-"gruppe": "Vokabeln",
-"name": "Mythologia-Wortschatz, ganzes Buch (gr – dt)",
+"gruppe": "Griechisch",
+"name": "Mythologia (gr – dt)",
 "lektionen": [
 "L1",
 "L2",
@@ -4596,7 +4596,8 @@ window.MEMORY_DECKS = [
 "paare": [
 {
 "a": {
-"t": "τίς;"
+"t": "τίς;",
+"s": "τί; Gen. τίνος"
 },
 "b": {
 "t": "wer?"
@@ -4614,7 +4615,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὅδε"
+"t": "ὅδε",
+"s": "ἥδε, τόδε"
 },
 "b": {
 "t": "der hier, dieser"
@@ -4633,7 +4635,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἄλλος"
+"t": "ἄλλος",
+"s": "η, ο"
 },
 "b": {
 "t": "ein anderer"
@@ -4642,7 +4645,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐκεῖνος"
+"t": "ἐκεῖνος",
+"s": "η, ο"
 },
 "b": {
 "t": "der da, jener"
@@ -4651,7 +4655,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "οὗτος"
+"t": "οὗτος",
+"s": "αὕτη, τοῦτο"
 },
 "b": {
 "t": "der hier, dieser"
@@ -4679,7 +4684,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "καὶ …"
+"t": "καὶ …",
+"s": "(Konj., auch Adv.)"
 },
 "b": {
 "t": "1. und 2. auch"
@@ -4698,7 +4704,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "διό"
+"t": "διό",
+"s": "(Konj.)"
 },
 "b": {
 "t": "deswegen"
@@ -4731,11 +4738,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "nicht"
 },
-"k": "L2",
-"ks": [
-"L2",
-"L3"
-]
+"k": "L2"
 },
 {
 "a": {
@@ -4758,7 +4761,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "γὰρ …"
+"t": "γὰρ …",
+"s": "(Konj.)"
 },
 "b": {
 "t": "denn, nämlich"
@@ -4900,7 +4904,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἀθάνατος"
+"t": "ἀθάνατος",
+"s": "ον"
 },
 "b": {
 "t": "unsterblich"
@@ -4909,7 +4914,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "εἰσίν"
+"t": "εἰσίν",
+"s": "(zu εἰμί)"
 },
 "b": {
 "t": "sie sind"
@@ -4928,7 +4934,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "δὲ …"
+"t": "δὲ …",
+"s": "(Konj.)"
 },
 "b": {
 "t": "1. aber 2. und"
@@ -4946,7 +4953,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἴδιος"
+"t": "ἴδιος",
+"s": "α, ον"
 },
 "b": {
 "t": "eigen"
@@ -5081,7 +5089,17 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἀλλά"
+"t": "οὐ = οὐκ = οὐχ (Lektion 3)"
+},
+"b": {
+"t": "nicht"
+},
+"k": "L3"
+},
+{
+"a": {
+"t": "ἀλλά",
+"s": "(Konj.)"
 },
 "b": {
 "t": "1. aber 2. sondern"
@@ -5371,7 +5389,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐγώ"
+"t": "ἐγώ",
+"s": "ἐμοῦ (μου) usw."
 },
 "b": {
 "t": "ich"
@@ -5380,7 +5399,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "εἰμί"
+"t": "εἰμί",
+"s": "(Inf. εἶναι)"
 },
 "b": {
 "t": "ich bin => sein*"
@@ -5437,7 +5457,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "σύ"
+"t": "σύ",
+"s": "σοῦ (σου) usw."
 },
 "b": {
 "t": "du"
@@ -5486,7 +5507,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "εἰ …"
+"t": "εἰ …",
+"s": "(Konj.)"
 },
 "b": {
 "t": "wenn"
@@ -5515,7 +5537,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὑμεῖς"
+"t": "ὑμεῖς",
+"s": "ὑμῶν usw."
 },
 "b": {
 "t": "ihr"
@@ -5765,7 +5788,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐπεὶ …"
+"t": "ἐπεὶ …",
+"s": "(Konj.)"
 },
 "b": {
 "t": "1. als, nachdem 2. weil"
@@ -5774,7 +5798,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "οὖν"
+"t": "οὖν",
+"s": "(Partikel)"
 },
 "b": {
 "t": "also, folglich"
@@ -5952,7 +5977,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "δύο"
+"t": "δύο",
+"s": "Gen. und Dat. δυοῖν"
 },
 "b": {
 "t": "zwei"
@@ -6018,7 +6044,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "πῶς;"
+"t": "πῶς;",
+"s": "(interrogativ direkt (auch ind.))"
 },
 "b": {
 "t": "wie?"
@@ -6259,7 +6286,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὡς …"
+"t": "ὡς …",
+"s": "(relativ spez.)"
 },
 "b": {
 "t": "1. wie 2. als 3. dass"
@@ -6288,7 +6316,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "μή"
+"t": "μή",
+"s": "(Adv., auch Konj.)"
 },
 "b": {
 "t": "nicht (bei Imperativen)"
@@ -6316,7 +6345,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "μηδέ"
+"t": "μηδέ",
+"s": "(Konj., auch Adv.)"
 },
 "b": {
 "t": "und … nicht (bei Imperativen)"
@@ -6362,7 +6392,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "νῦν"
+"t": "νῦν",
+"s": "(Adv.)"
 },
 "b": {
 "t": "nun, jetzt"
@@ -6476,7 +6507,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὅτι …"
+"t": "ὅτι …",
+"s": "(Konj.)"
 },
 "b": {
 "t": "1. dass 2. weil"
@@ -6514,7 +6546,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐπὶ …",
+"t": "ἐπὶ … (m. Akk.)",
 "s": "(m. Akk.)"
 },
 "b": {
@@ -6602,7 +6634,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "δή"
+"t": "δή",
+"s": "(Partikel)"
 },
 "b": {
 "t": "1. also 2. wirklich"
@@ -6659,7 +6692,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "μετὰ …",
+"t": "μετὰ … (m. Gen.)",
 "s": "(m. Gen.)"
 },
 "b": {
@@ -6870,7 +6903,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἦν"
+"t": "ἦν",
+"s": "(Impf. zu εἰμί)"
 },
 "b": {
 "t": "er war"
@@ -6888,7 +6922,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὥστε …"
+"t": "ὥστε …",
+"s": "(Konj.)"
 },
 "b": {
 "t": "so dass"
@@ -7004,7 +7039,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὅπου …"
+"t": "ὅπου …",
+"s": "(relativ allg.)"
 },
 "b": {
 "t": "wo"
@@ -7013,7 +7049,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὅτε …"
+"t": "ὅτε …",
+"s": "(relativ spez.)"
 },
 "b": {
 "t": "als"
@@ -7169,7 +7206,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἄμφω"
+"t": "ἄμφω",
+"s": "Gen. und Dat. ἀμφοῖν"
 },
 "b": {
 "t": "beide"
@@ -7270,11 +7308,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "1. einnehmen 2. ertappen"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7324,11 +7358,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "1. aufnehmen 2. töten"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7342,21 +7372,18 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἄγω",
+"t": "ἄγω (mit Aoristform)",
 "s": "Aorist: ἤγαγον"
 },
 "b": {
 "t": "führen, treiben"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
-"t": "ἐπειδὴ …"
+"t": "ἐπειδὴ …",
+"s": "(Konj.)"
 },
 "b": {
 "t": "1. als, nachdem 2. weil"
@@ -7449,11 +7476,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "nehmen, bekommen"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7463,15 +7486,12 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "(er)leiden"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
-"t": "αὐτός"
+"t": "αὐτός",
+"s": "ή, ό"
 },
 "b": {
 "t": "er selbst"
@@ -7489,17 +7509,13 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἀντι·λέγω",
+"t": "ἀντι·λέγω (mit Aoristform)",
 "s": "Aorist: ἀντ·εῖπον"
 },
 "b": {
 "t": "widersprechen, sich widersetzen"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7519,11 +7535,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "1. werfen 2. treffen"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7533,11 +7545,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "haben, halten"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7557,25 +7565,17 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "sterben"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
-"t": "κατα·λείπω",
+"t": "κατα·λείπω (mit Aoristform)",
 "s": "Aorist: κατ·έλιπον"
 },
 "b": {
 "t": "verlassen, (zurück) lassen"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7585,11 +7585,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "sehen"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7599,11 +7595,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "sagen"
 },
-"k": "L11",
-"ks": [
-"L11",
-"L12Ü"
-]
+"k": "L11"
 },
 {
 "a": {
@@ -7675,7 +7667,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "περὶ …",
+"t": "περὶ … (m. Gen.)",
 "s": "(m. Gen.)"
 },
 "b": {
@@ -7751,11 +7743,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "der Athener"
 },
-"k": "L12",
-"ks": [
-"L12",
-"L13"
-]
+"k": "L12"
 },
 {
 "a": {
@@ -7896,13 +7884,143 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "τυγχάνω",
+"t": "ἄγω (mit Aoristform, Lektion 12Ü)",
+"s": "Aorist: ἤγαγον"
+},
+"b": {
+"t": "führen, treiben"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "ἀν·αιρέ·ω (mit Aoristform)",
+"s": "Aorist: ἀν·εῖλον"
+},
+"b": {
+"t": "1. aufnehmen 2. töten"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "ἀντι·λέγω (mit Aoristform, Lektion 12Ü)",
+"s": "Aorist: ἀντ·εῖπον"
+},
+"b": {
+"t": "widersprechen, sich widersetzen"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "ἀπο·θνῄσκω (mit Aoristform)",
+"s": "Aorist: ἀπ·έθανον"
+},
+"b": {
+"t": "sterben"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "βάλλω (mit Aoristform)",
+"s": "Aorist: ἔβαλον"
+},
+"b": {
+"t": "1. werfen 2. treffen"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "ἔχω (mit Aoristform)",
+"s": "Aorist: ἔσχον"
+},
+"b": {
+"t": "haben, halten"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "κατα·λαμβάνω (mit Aoristform)",
+"s": "Aorist: κατ·έλαβον"
+},
+"b": {
+"t": "1. einnehmen 2. ertappen"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "κατα·λείπω (mit Aoristform, Lektion 12Ü)",
+"s": "Aorist: κατ·έλιπον"
+},
+"b": {
+"t": "verlassen, (zurück) lassen"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "λαμβάνω (mit Aoristform)",
+"s": "Aorist: ἔλαβον"
+},
+"b": {
+"t": "nehmen, bekommen"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "λέγω (mit Aoristform)",
+"s": "Aorist: εἶπον"
+},
+"b": {
+"t": "sagen"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "ὁρά·ω (mit Aoristform)",
+"s": "Aorist: εἶδον"
+},
+"b": {
+"t": "sehen"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "πάσχω (mit Aoristform)",
+"s": "Aorist: ἔπαθον"
+},
+"b": {
+"t": "(er)leiden"
+},
+"k": "L12Ü"
+},
+{
+"a": {
+"t": "τυγχάνω (mit Aoristform)",
 "s": "Aorist: ἔτυχον; (m. Gen.)"
 },
 "b": {
 "t": "treffen, erreichen, bekommen (etw./jdn.)"
 },
 "k": "L12Ü"
+},
+{
+"a": {
+"t": "Ἀθηναῖος (Lektion 13)",
+"s": "ὁ"
+},
+"b": {
+"t": "der Athener"
+},
+"k": "L13"
 },
 {
 "a": {
@@ -7926,7 +8044,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "οὐδέ"
+"t": "οὐδέ",
+"s": "(Konj., auch Adv.)"
 },
 "b": {
 "t": "und nicht, auch nicht, aber nicht"
@@ -8146,7 +8265,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἔν·ειμι"
+"t": "ἔν·ειμι",
+"s": "(zu εἰμί)"
 },
 "b": {
 "t": "drin sein"
@@ -8426,7 +8546,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὥσπερ …"
+"t": "ὥσπερ …",
+"s": "(Adv.)"
 },
 "b": {
 "t": "wie …"
@@ -8600,7 +8721,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "διὰ …",
+"t": "διὰ … (m. Gen.)",
 "s": "(m. Gen.)"
 },
 "b": {
@@ -8694,11 +8815,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "mehr, eher"
 },
-"k": "L14",
-"ks": [
-"L14",
-"L22"
-]
+"k": "L14"
 },
 {
 "a": {
@@ -8771,7 +8888,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "φησί(ν)"
+"t": "φησί(ν)",
+"s": "(zu φημί)"
 },
 "b": {
 "t": "er, sie, es sagt"
@@ -8862,15 +8980,12 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "fragen"
 },
-"k": "L15",
-"ks": [
-"L15",
-"L16"
-]
+"k": "L15"
 },
 {
 "a": {
-"t": "ποῖ;"
+"t": "ποῖ;",
+"s": "(interrogativ direkt (auch ind.))"
 },
 "b": {
 "t": "wohin?"
@@ -8909,7 +9024,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἡμεῖς"
+"t": "ἡμεῖς",
+"s": "ἡμῶν usw."
 },
 "b": {
 "t": "wir"
@@ -8918,7 +9034,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "κρατέ·ω",
+"t": "κρατέ·ω (Lektion 15)",
 "s": "1. (m. Akk.) 2. (m. Gen.)"
 },
 "b": {
@@ -8943,11 +9059,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "warum?"
 },
-"k": "L15",
-"ks": [
-"L15",
-"L16"
-]
+"k": "L15"
 },
 {
 "a": {
@@ -9040,16 +9152,13 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "οἷον"
+"t": "οἷον",
+"s": "adv."
 },
 "b": {
 "t": "wie zum Beispiel"
 },
-"k": "L15",
-"ks": [
-"L15",
-"L16"
-]
+"k": "L15"
 },
 {
 "a": {
@@ -9336,7 +9445,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "πάρ·ειμι"
+"t": "πάρ·ειμι",
+"s": "(zu εἰμί)"
 },
 "b": {
 "t": "anwesend sein"
@@ -9460,6 +9570,24 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
+"t": "ἐρωτά·ω (Lektion 16)"
+},
+"b": {
+"t": "fragen"
+},
+"k": "L16"
+},
+{
+"a": {
+"t": "διὰ τί; (Lektion 16)"
+},
+"b": {
+"t": "warum?"
+},
+"k": "L16"
+},
+{
+"a": {
 "t": "ἀπο·κρίνομαι"
 },
 "b": {
@@ -9565,10 +9693,20 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἦ"
+"t": "ἦ",
+"s": "(Partikel)"
 },
 "b": {
 "t": "gewiss"
+},
+"k": "L16"
+},
+{
+"a": {
+"t": "οἷον (Lektion 16)"
+},
+"b": {
+"t": "wie zum Beispiel"
 },
 "k": "L16"
 },
@@ -9749,7 +9887,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "αἱρέ·ω",
+"t": "αἱρέ·ω (mit Aoristform)",
 "s": "Aorist: ἑλεῖν"
 },
 "b": {
@@ -9807,7 +9945,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "τινές"
+"t": "τινές",
+"s": "(enklitisch)"
 },
 "b": {
 "t": "einige"
@@ -9865,7 +10004,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἔρχομαι",
+"t": "ἔρχομαι (mit Aoristform)",
 "s": "Aorist: ἦλθον"
 },
 "b": {
@@ -9925,7 +10064,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "μανθάνω",
+"t": "μανθάνω (mit Aoristform)",
 "s": "Aorist: ἔμαθον"
 },
 "b": {
@@ -9983,7 +10122,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐμ·πίπτω εἰς …",
+"t": "ἐμ·πίπτω εἰς … (mit Aoristform)",
 "s": "Aorist: ἐν·έπεσον"
 },
 "b": {
@@ -10099,7 +10238,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "φεύγω",
+"t": "φεύγω (mit Aoristform)",
 "s": "Aorist: ἔφυγον"
 },
 "b": {
@@ -10157,7 +10296,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "πόθεν;"
+"t": "πόθεν;",
+"s": "(interrogativ direkt (auch ind.))"
 },
 "b": {
 "t": "woher?"
@@ -10224,7 +10364,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ξένιος"
+"t": "ξένιος",
+"s": "α, ον"
 },
 "b": {
 "t": "gastlich"
@@ -10282,7 +10423,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐσθίω",
+"t": "ἐσθίω (mit Aoristform)",
 "s": "Aorist: ἔφαγον"
 },
 "b": {
@@ -10406,7 +10547,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "εὑρίσκω",
+"t": "εὑρίσκω (mit Aoristform)",
 "s": "Aorist: ηὗρον"
 },
 "b": {
@@ -10466,7 +10607,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "αὖθις"
+"t": "αὖθις",
+"s": "(Adv.)"
 },
 "b": {
 "t": "wieder"
@@ -10495,7 +10637,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἔφην"
+"t": "ἔφην",
+"s": "(Impf. zu φημί)"
 },
 "b": {
 "t": "sagte ich"
@@ -10572,7 +10715,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "τιτρώσκω",
+"t": "τιτρώσκω (mit Aoristform)",
 "s": "Aorist: ἔτρωσα"
 },
 "b": {
@@ -10601,7 +10744,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "γελά·ω",
+"t": "γελά·ω (mit Aoristform)",
 "s": "Aorist: ἐγέλασα"
 },
 "b": {
@@ -10649,7 +10792,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἄριστος"
+"t": "ἄριστος",
+"s": "η, ον"
 },
 "b": {
 "t": "bester"
@@ -10677,7 +10821,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "μέσος"
+"t": "μέσος",
+"s": "η, ον"
 },
 "b": {
 "t": "mitten, (der) mittlere"
@@ -10804,7 +10949,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὑπὸ …",
+"t": "ὑπὸ … (m. Gen.)",
 "s": "(m. Gen.)"
 },
 "b": {
@@ -10929,7 +11074,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "οὐκέτι"
+"t": "οὐκέτι",
+"s": "(Adv.)"
 },
 "b": {
 "t": "nicht mehr"
@@ -10968,7 +11114,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἀφ·ικνέ·ομαι",
+"t": "ἀφ·ικνέ·ομαι (mit Aoristform)",
 "s": "Aorist: ἀφ·ικόμην"
 },
 "b": {
@@ -11037,7 +11183,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "εἰ … (neue Bedeutung)"
+"t": "εἰ … (neue Bedeutung)",
+"s": "(Konj.)"
 },
 "b": {
 "t": "1. wenn 2. ob"
@@ -11375,7 +11522,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "γίγνομαι",
+"t": "γίγνομαι (mit Aoristform)",
 "s": "Aorist: ἐγενόμην"
 },
 "b": {
@@ -11470,7 +11617,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "αἰδέ·ομαι",
+"t": "αἰδέ·ομαι (mit Aoristform)",
 "s": "(m. Akk.); Aorist: ᾐδέσθην"
 },
 "b": {
@@ -11489,7 +11636,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἥδομαι",
+"t": "ἥδομαι (mit Aoristform)",
 "s": "(m. Dat.); Aorist: ἥσθην"
 },
 "b": {
@@ -11509,7 +11656,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "λαμβάνω",
+"t": "λαμβάνω (mit Aoristform, Lektion 22)",
 "s": "Aor. Pass.: ἐλήφθην"
 },
 "b": {
@@ -11575,7 +11722,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐπὶ …",
+"t": "ἐπὶ … (m. Dat.)",
 "s": "(m. Dat.)"
 },
 "b": {
@@ -11595,7 +11742,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὀργίζομαι",
+"t": "ὀργίζομαι (mit Aoristform)",
 "s": "Aorist: ὠργίσθην"
 },
 "b": {
@@ -11651,6 +11798,16 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
+"t": "μᾶλλον (Lektion 22)",
+"s": "(Adv.)"
+},
+"b": {
+"t": "mehr, eher"
+},
+"k": "L22"
+},
+{
+"a": {
 "t": "ὀργίζω"
 },
 "b": {
@@ -11689,7 +11846,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "δύναμαι"
+"t": "δύναμαι",
+"s": "Fut. δυνήσομαι. Aor. ἐδυνήθην"
 },
 "b": {
 "t": "können"
@@ -11717,7 +11875,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "τιτρώσκω",
+"t": "τιτρώσκω (mit Aoristform, Lektion 22)",
 "s": "Aor. Pass.: ἐτρώθην"
 },
 "b": {
@@ -11959,7 +12117,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "φοβέ·ομαι, μὴ …",
+"t": "φοβέ·ομαι, μὴ … (m. Konj.)",
 "s": "(m. Konj.)"
 },
 "b": {
@@ -12131,11 +12289,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "suchen"
 },
-"k": "L23",
-"ks": [
-"L23",
-"L33"
-]
+"k": "L23"
 },
 {
 "a": {
@@ -12274,7 +12428,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "(ὁ) τρίτος"
+"t": "(ὁ) τρίτος",
+"s": "η, ον"
 },
 "b": {
 "t": "(der) dritte"
@@ -12616,7 +12771,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἔχω",
+"t": "ἔχω (m. Inf.)",
 "s": "(m. Inf.)"
 },
 "b": {
@@ -12723,7 +12878,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "χρή"
+"t": "χρή",
+"s": "Inf. χρῆναι. Impf. (ἐ)χρῆν. Fut. χρήσει"
 },
 "b": {
 "t": "es ist nötig, man muss"
@@ -13176,7 +13332,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "παρὰ …",
+"t": "παρὰ … (m. Dat.)",
 "s": "(m. Dat.)"
 },
 "b": {
@@ -13244,7 +13400,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "κεῖμαι"
+"t": "κεῖμαι",
+"s": "Fut. κείσομαι"
 },
 "b": {
 "t": "liegen"
@@ -13302,7 +13459,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "φοβέ·ομαι, μὴ …",
+"t": "φοβέ·ομαι, μὴ … (mit Aoristform)",
 "s": "Aorist: ἐφοβήθην"
 },
 "b": {
@@ -13380,7 +13537,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "συμ·βαίνει"
+"t": "συμ·βαίνει",
+"s": "Fut. συμβήσεται. Aor. συνέβη. Pf. συμβέβηκε(ν)"
 },
 "b": {
 "t": "es ereignet sich"
@@ -13436,7 +13594,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "βαίνω",
+"t": "βαίνω (mit Aoristform)",
 "s": "Aorist: ἔβην"
 },
 "b": {
@@ -13571,7 +13729,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "γιγνώσκω",
+"t": "γιγνώσκω (mit Aoristform)",
 "s": "Aorist: ἔγνων"
 },
 "b": {
@@ -13639,7 +13797,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὡς",
+"t": "ὡς (m. Partizip)",
 "s": "(m. Partizip)"
 },
 "b": {
@@ -13714,7 +13872,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἔπ·ειμι"
+"t": "ἔπ·ειμι",
+"s": "(zu εἰμί)"
 },
 "b": {
 "t": "herankommen, angreifen"
@@ -13732,7 +13891,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "τοίνυν"
+"t": "τοίνυν",
+"s": "(Partikel)"
 },
 "b": {
 "t": "also, folglich, gewiss"
@@ -13751,7 +13911,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἄν",
+"t": "ἄν (Lektion 28)",
 "s": "(m. Ind. Impf. oder Aor. im Hauptsatz)"
 },
 "b": {
@@ -13818,7 +13978,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "κρατέ·ω",
+"t": "κρατέ·ω (m. Gen.)",
 "s": "(m. Gen.)"
 },
 "b": {
@@ -13868,7 +14028,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "πείθομαι",
+"t": "πείθομαι (mit Aoristform)",
 "s": "Aorist: ἐπείσθην"
 },
 "b": {
@@ -13926,7 +14086,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "τοιάδε"
+"t": "τοιάδε",
+"s": "(ntr. Pl.)"
 },
 "b": {
 "t": "Folgendes"
@@ -13935,7 +14096,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "μηδέ (neue Bedeutung)"
+"t": "μηδέ (neue Bedeutung)",
+"s": "(Konj., auch Adv.)"
 },
 "b": {
 "t": "und nicht, auch nicht, aber nicht"
@@ -14002,7 +14164,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "παύομαι",
+"t": "παύομαι (m. Gen.)",
 "s": "(m. Gen.)"
 },
 "b": {
@@ -14012,7 +14174,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἄν",
+"t": "ἄν (Lektion 29)",
 "s": "(m. Optativ im Hauptsatz)"
 },
 "b": {
@@ -14061,7 +14223,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐπὶ …",
+"t": "ἐπὶ … (m. Dat., Lektion 29)",
 "s": "(m. Dat.)"
 },
 "b": {
@@ -14292,7 +14454,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "φύσει"
+"t": "φύσει",
+"s": "(Adv.)"
 },
 "b": {
 "t": "von Natur aus"
@@ -14368,7 +14531,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "οἶμαι"
+"t": "οἶμαι",
+"s": "Aor. ᾠήθην"
 },
 "b": {
 "t": "glauben, meinen"
@@ -14524,7 +14688,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "παρὰ …",
+"t": "παρὰ … (m. Akk.)",
 "s": "(m. Akk.)"
 },
 "b": {
@@ -14718,11 +14882,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "es verhält sich …"
 },
-"k": "L31",
-"ks": [
-"L31",
-"L35"
-]
+"k": "L31"
 },
 {
 "a": {
@@ -14735,17 +14895,13 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐπὶ …",
+"t": "ἐπὶ … (m. Dat., Lektion 31)",
 "s": "(m. Dat.)"
 },
 "b": {
 "t": "für, zum Zweck"
 },
-"k": "L31",
-"ks": [
-"L31",
-"L35"
-]
+"k": "L31"
 },
 {
 "a": {
@@ -14891,11 +15047,7 @@ window.MEMORY_DECKS = [
 "b": {
 "t": "ebenso"
 },
-"k": "L32",
-"ks": [
-"L32",
-"L34"
-]
+"k": "L32"
 },
 {
 "a": {
@@ -14959,17 +15111,13 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "δίδωμι",
+"t": "δίδωμι (Lektion 32)",
 "s": "Inf. Aorist: δοῦναι"
 },
 "b": {
 "t": "geben"
 },
-"k": "L32",
-"ks": [
-"L32",
-"L35"
-]
+"k": "L32"
 },
 {
 "a": {
@@ -14983,7 +15131,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "οἶδα"
+"t": "οἶδα",
+"s": "Pf. Inf. εἰδέναι Fut. εἴσομαι"
 },
 "b": {
 "t": "wissen"
@@ -14992,7 +15141,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "μέντοι"
+"t": "μέντοι",
+"s": "(Partikel)"
 },
 "b": {
 "t": "freilich, zwar"
@@ -15011,7 +15161,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "πρὶν …",
+"t": "πρὶν … (m. Inf.)",
 "s": "(m. Inf.)"
 },
 "b": {
@@ -15021,7 +15171,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἐν·τυγχάνω",
+"t": "ἐν·τυγχάνω (mit Aoristform)",
 "s": "(m. Dat.); Aorist: ἐν·έτυχον"
 },
 "b": {
@@ -15040,7 +15190,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἥδομαι",
+"t": "ἥδομαι (m. Part.)",
 "s": "(m. Part.)"
 },
 "b": {
@@ -15050,7 +15200,17 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "δήπου"
+"t": "ζητέ·ω (Lektion 33)"
+},
+"b": {
+"t": "suchen"
+},
+"k": "L33"
+},
+{
+"a": {
+"t": "δήπου",
+"s": "(Partikel)"
 },
 "b": {
 "t": "doch wohl"
@@ -15079,7 +15239,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ἄρα"
+"t": "ἄρα",
+"s": "(Partikel)"
 },
 "b": {
 "t": "also, folglich"
@@ -15185,7 +15346,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "κάμνω",
+"t": "κάμνω (m. Part.)",
 "s": "(m. Part.)"
 },
 "b": {
@@ -15283,7 +15444,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "κάθ·ημαι"
+"t": "κάθ·ημαι",
+"s": "(wie Pf.) Impf. ἐκαθήμην"
 },
 "b": {
 "t": "sitzen"
@@ -15297,6 +15459,16 @@ window.MEMORY_DECKS = [
 },
 "b": {
 "t": "der Mantel"
+},
+"k": "L34"
+},
+{
+"a": {
+"t": "ὡσαύτως (Lektion 34)",
+"s": "(Adv.)"
+},
+"b": {
+"t": "ebenso"
 },
 "k": "L34"
 },
@@ -15372,7 +15544,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὑπὸ …",
+"t": "ὑπὸ … (m. Akk.)",
 "s": "(m. Akk.)"
 },
 "b": {
@@ -15589,7 +15761,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "μυρίοι"
+"t": "μυρίοι",
+"s": "αι, α"
 },
 "b": {
 "t": "zehntausend, unzählige"
@@ -15625,6 +15798,16 @@ window.MEMORY_DECKS = [
 "t": "denken (an etw.)"
 },
 "k": "L34"
+},
+{
+"a": {
+"t": "ἔχει (Lektion 35)",
+"s": "(m. Adv.)"
+},
+"b": {
+"t": "es verhält sich …"
+},
+"k": "L35"
 },
 {
 "a": {
@@ -15843,6 +16026,16 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
+"t": "ἐπὶ … (m. Dat., Lektion 35)",
+"s": "(m. Dat.)"
+},
+"b": {
+"t": "für, zum Zweck"
+},
+"k": "L35"
+},
+{
+"a": {
 "t": "τεκμήριον",
 "s": "τό"
 },
@@ -15853,7 +16046,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "καίτοι"
+"t": "καίτοι",
+"s": "(Partikel)"
 },
 "b": {
 "t": "und doch"
@@ -15917,7 +16111,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὁπότε …"
+"t": "ὁπότε …",
+"s": "(relativ allg.)"
 },
 "b": {
 "t": "immer wenn"
@@ -15935,7 +16130,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "αἰσθάνομαι",
+"t": "αἰσθάνομαι (mit Aoristform)",
 "s": "Aorist: ᾐσθόμην"
 },
 "b": {
@@ -15965,7 +16160,17 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ὡς",
+"t": "δίδωμι (Lektion 35)",
+"s": "Inf. Aorist: δοῦναι"
+},
+"b": {
+"t": "geben"
+},
+"k": "L35"
+},
+{
+"a": {
+"t": "ὡς (m. Superlativ)",
 "s": "(m. Superlativ)"
 },
 "b": {
@@ -16002,7 +16207,8 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "ᾔδει"
+"t": "ᾔδει",
+"s": "(Plpf. zu οἶδα)"
 },
 "b": {
 "t": "er, sie, es wusste"
@@ -16011,7 +16217,7 @@ window.MEMORY_DECKS = [
 },
 {
 "a": {
-"t": "πρὶν …",
+"t": "πρὶν … (m. Ind.)",
 "s": "(m. Ind.)"
 },
 "b": {
