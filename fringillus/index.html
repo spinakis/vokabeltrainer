@@ -2659,8 +2659,10 @@ function pwaNeueFassung(o){
     if(!hinweis) return;
     var unten="calc(env(safe-area-inset-bottom,0px) + 10px)", b=o.ueber && document.querySelector(o.ueber);
     if(b){ var r=b.getBoundingClientRect(); if(r.height>0 && r.top<innerHeight && r.top>innerHeight*0.4 && getComputedStyle(b).display!=="none") unten=Math.round(innerHeight-r.top+10)+"px"; }
-    hinweis.style.bottom=unten;
+    if(hinweis.style.bottom!==unten) hinweis.style.bottom=unten;
   }
+  var lageRaf=0;
+  function lageSpaeter(){ if(lageRaf) return; lageRaf=requestAnimationFrame(function(){ lageRaf=0; lage(); }); }   // Ansichtswechsel (Reiterleiste erscheint oder verschwindet): Lage neu rechnen
   function zeige(){
     if(laedt) return;
     var h=hinweis;
@@ -2668,7 +2670,8 @@ function pwaNeueFassung(o){
       h=hinweis=document.createElement("div"); h.id="pwaNeu"; h.setAttribute("role","status"); h.setAttribute("data-notr","");
       var s=document.createElement("span"), b=document.createElement("button");
       b.type="button"; b.addEventListener("click",laden); h.appendChild(s); h.appendChild(b); document.body.appendChild(h);
-      addEventListener("resize",lage);
+      addEventListener("resize",lage); addEventListener("hashchange",lageSpaeter); addEventListener("popstate",lageSpaeter);
+      try{ new MutationObserver(function(m){ for(var i=0;i<m.length;i++) if(!h.contains(m[i].target)){ lageSpaeter(); return; } }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:["hidden","class","style"]}); }catch(e){}
     }
     h.firstChild.textContent=text("text","New version available."); h.lastChild.textContent=text("knopf","Load now");
     var fg=getComputedStyle(document.body).color, bg=getComputedStyle(document.body).backgroundColor;
